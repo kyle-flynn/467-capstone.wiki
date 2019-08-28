@@ -8,10 +8,10 @@
 
 <h2>Journals</h2>
 
-[Kyle's Journal](link here)<Br>
-[Sean's Journal](link here)<Br>
-[Hayden's Journal](link here)<Br>
-[Alex's Journal](link here)
+[Kyle's Journal](https://github.com/kyle-flynn/467-capstone/wiki/Kyle's-Journal)<Br>
+[Sean's Journal](https://github.com/kyle-flynn/467-capstone/wiki/Sean's-Journal)<Br>
+[Hayden's Journal](https://github.com/kyle-flynn/467-capstone/wiki/Hayden's-Journal)<Br>
+[Alex's Journal](https://github.com/kyle-flynn/467-capstone/wiki/Alex's-Journal)
 <h2>Deliverables</h2>
 
 [Prospectus](link here)

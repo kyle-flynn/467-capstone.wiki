@@ -1,6 +1,8 @@
-### 1/7/17 (0.5 hours)
-Met team after class exchanged contacts. Also, reviewed course and sponsor documents.
+### 8/28/19 (0.5 hours)
+Set up intital wiki and communicated with team to decide what project to do.
 
-### 1/9/17 (1.25 hours)
-Started my development Journal.
-Team meeting Allendale
+
+
+### Total Number of Hours: 0.5
+
+

@@ -3,23 +3,23 @@
 <h2>Team Description</h2>
 <h3>Summary of Technical Strengths</h3>
 
-**Kyle F:**  
+**Kyle F:** Kyle is a well-rounded engineer. He has written software in various languages and contexts in team-based and individual environments. This includes Java, JavaScript/TypeScript, C/C++, and Python. His greatest strengths are in troubleshooting/debugging, problem-solving, compromising, and quick-learning. No matter the deadline, Kyle will meet every challenge with a unique perspective.
 
-**Sean G:** 
+**Sean G:** Sean has a broad spectrum of surface level experience, along with a couple areas with which he has spent time delving beyond novice interactions. Just like his teammates, he has standard GVSU Object-Oriented familiarity (C, C++, Python, Java) as well as C#. He also has some healthy exposure to both front (HTML, CSS, VueJS) and back end development (MySQL, PHP, Firebase) thanks to his previous internships. Sean’s greatest strengths are his ability to adapt in the face of major roadblocks and his drive to see how the bigger picture connects.
 
-**Hayden T:** 
+**Hayden T:** Hayden is a computer science major and not working at the moment. His preferred language is Java followed by C++ and Python. Hayden has experience in front end development and Graphical Interface Enhancement. His strong suit lies in the way he makes projects look and his communications skills. His design and creative should help excel in this project.
 
-**Alex C:** 
+**Alex C:** Previous knowledge in C++ and Python. Understanding of networking and requirements. Ability to quickly debug a program and understand whats needed for the fix.
 
 <h3>Anticipation of Growth Areas</h3>
 
-**Kyle F:**  
+**Kyle F:** In this context, Kyle has never led a team in a project setting where his teammates have nominal experience in the subject. This will be a true test of how confident he can be in this environment, and how successful he can be at teaching others what he has learned. In combination with that, Kyle is hoping to learn more about project management and tasking between sprints.
 
-**Sean G:** 
+**Sean G:** Sean may be familiar with a wide variety of assets however, his surface level understanding of them means that he will inevitably spend much of the beginning stages of the project becoming reacquainted with them within the relevant scope. Aiming to accomplish even a small project goal whenever time is spent re-familiarizing himself with the material would drastically improve his contributions during the first few weeks. Sean is eager to witness how all the different parts will be linked together to produce a functional game.
 
-**Hayden T:** 
+**Hayden T:** Hayden has a lot of weakness that by far out number his strengths so he hopes to shorten this list a lot this semester. Taking on responsibility and keeping to finite schedule will also benefit Hayden in the long run. He also hopes to improve and grow on group working skills and communication. There is still a lot more for Hayden to learn and understand and that he has barely touched on in the game world.
 
-**Alex C:** 
+**Alex C:** Integration of multiple users files (previous projects were individual work) and improvements in planning/preparing for whats needed to finish the project and what methods are needed to accomplish each step.
 
 <h2>Project Description</h2>
 <h3>Background</h3>

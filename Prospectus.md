@@ -28,7 +28,6 @@ Our goal is to create a RPG style game and designer capable of creating the worl
 We hope to include a robust system to create the worlds from a selection of premade “plates” to represent different terrain and provide interaction between user and the world they are put into.
 
 
-
 <h3>Description of Intended Features/Backlog</h3>
 
 

@@ -2,7 +2,7 @@
 
 #### The team members 
 1. Kyle Flynn 
-2. Sean G
+2. Sean Greene
 3. Hayden Townley
 4. Alex Cross
 

@@ -23,6 +23,7 @@
 
 <h2>Project Description</h2>
 <h3>Background</h3>
+
 Our goal is to create a RPG style game and designer capable of creating the world and environment while also having fluid mechanics and controls so it provides the player with an easy to learn and enjoy the game with minimal requirements beyond a system to play on.
 
 We hope to include a robust system to create the worlds from a selection of premade “plates” to represent different terrain and provide interaction between user and the world they are put into.
@@ -32,23 +33,25 @@ We hope to include a robust system to create the worlds from a selection of prem
 
 
 <h3>Anticipated Platform / Tooling</h3>
+
 This project will be completed primarily using <b>C++ 17</b>, <b>SFML</b>, and <b>CMake</b> for <b>Windows 10</b>.
 
 The tooling listed above are core essentials to making this project a success. C++ is a great language for low-level memory management, which can be taken advantage of with SFML, a library that abstracts device functionality such as the window, graphics, and audio. Using CMake will ensure all teammates utilize the same compiler so that we can maintain project integrity throughout development machines.
 
 <h2>Relevant Ethical Principles</h2>
-1.3 Be honest and trustworthy.
 
-1.5 Respect the work required to produce new ideas, inventions, creative works, and computing artifacts.
+<b>1.3</b> Be honest and trustworthy.
 
-2.1 Strive to achieve high quality in both the processes and products of professional work.
+<b>1.5</b> Respect the work required to produce new ideas, inventions, creative works, and computing artifacts.
 
-2.2 Maintain high standards of professional competence, conduct, and ethical practice.
+<b>2.1</b> Strive to achieve high quality in both the processes and products of professional work.
 
-2.4 Accept and provide appropriate professional review.
+<b>2.2</b> Maintain high standards of professional competence, conduct, and ethical practice.
 
-3.3 Manage personnel and resources to enhance the quality of working life.
+<b>2.4</b> Accept and provide appropriate professional review.
 
-3.5 Create opportunities for members of the organization or group to grow as professionals. 
+<b>3.3</b> Manage personnel and resources to enhance the quality of working life.
+
+<b>3.5</b> Create opportunities for members of the organization or group to grow as professionals. 
  
-4.1 Uphold, promote, and respect the principles of the Code.
+<b>4.1</b> Uphold, promote, and respect the principles of the Code.

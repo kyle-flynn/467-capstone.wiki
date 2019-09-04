@@ -30,7 +30,18 @@ We hope to include a robust system to create the worlds from a selection of prem
 
 
 <h3>Description of Intended Features/Backlog</h3>
-
+<ul>
+<li>In-Game Clock that dictates outcomes of some quests to give players a sense of urgency</li>
+<li>Customizable damage reporting (Options to: quickly display damage above token taking damage, display critical damage dealt differently than normal, print to console for recent history of damage dealt by tokenA to tokenB)</li>
+<li>Outcome Engine that decides the results of situations depending on algorithm output (Calculated based on inventory, environment, & token-inherent factors; all of which are then weighed against an element of luck) {Critical success/failure are determined here}</li>
+<li>Customizable Health Display (Options to Display HP: Bar {w/ or w/o color change based on current percentage of max hp}, Current/Max, Percentage)</li>
+<li>Turn-Based Combat System</li>
+<li>Party System that allows you to implement team strategies during combat</li>
+<li>Inventory System that keeps track of cumulative weight (Carrying capacity potentially affected by strength of token)</li>
+<li>Morality Tracker that dictates outcomes of some quests dependent on history of in-game actions</li>
+<li>Save files stored in realtime database</li>
+<li>Game Statistics for things like: total damage dealt/received, kill/death count, total time elapsed, etc.</li>
+</ul>
 
 <h3>Anticipated Platform / Tooling</h3>
 

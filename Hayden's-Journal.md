@@ -6,6 +6,6 @@ Tried setting up meeting to discuss project
 Had phone call with group to discuss what we actualy want to do for the project. Set up Prospectus google doc.
 ### 9/3/19 (1.5 hours) 
 Worked on Prospectus. Had confrence call with Sean to discuss project.  
-### Total Number of Hours: 2.25
+### Total Number of Hours: 3.25
 
 

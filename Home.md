@@ -15,3 +15,4 @@
 <h2>Deliverables</h2>
 
 [Prospectus](https://github.com/kyle-flynn/467-capstone/wiki/Prospectus)
+[Feasibility](https://github.com/kyle-flynn/467-capstone/wiki/Feasability)

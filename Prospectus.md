@@ -24,10 +24,11 @@
 <h2>Project Description</h2>
 <h3>Background</h3>
 
-Our goal is to create a RPG style game and designer capable of creating the world and environment while also having fluid mechanics and controls so it provides the player with an easy to learn and enjoy the game with minimal requirements beyond a system to play on.
+Our goal is to create a D&D style game similar to the Zeus game mode in Arma 3. It will include a world designer capable of either a procedurally generated world or one based off the dungeon masters own design, randomized character/enemy creator that can deliver a wide range of interactions across the entire journey, computer generated quests to fill gaps between larger quests granted by the DM if desired, and an easy to use interface to help visualize the usual pen and paper gameplay D&D offers.
 
-We hope to include a robust system to create the worlds from a selection of premade “plates” to represent different terrain and provide interaction between user and the world they are put into.
+The world generation is going to be a two-dimensional model that uses pre-made "plates" to represent different terrain and biomes then filled with landmarks like towns, caves, and dungeons. Character encounters are to be based off current location, quest history, quest status, overall party level, and gear level of individuals in the party when left to the computer to create otherwise the DM will have the option to create monsters and enemies they see fit to go against the party and save them for later or spawn them in wherever and whenever they want.
 
+To continue to add to the player's adventure and keep to the endless possibilities of pen and paper we plan on adding an option for players to send and receive models, assets, quest lines, and maps with each other either when planning a new game out or mid adventure being shared directly to the DM to implement them if they choose.
 
 <h3>Description of Intended Features/Backlog</h3>
 <ul>

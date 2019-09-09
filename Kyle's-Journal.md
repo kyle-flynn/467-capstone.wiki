@@ -13,4 +13,10 @@ Figured out how to setup C++ and SFML in Microsoft Visual Studio 2019. Successfu
 ### 9/6/19 (0.5 hours)
 Finished the `README.md` guide on how to install/setup the project.
 
-### Kyle's Total Hours: 4.25
+### 9/7/19 (1.0 hours)
+Researched game design patterns and prototyped versions of a 'Message Bus', a system of communicating between multiple systems.
+
+### 9/9/19 (1.0 hours)
+Successfully implemented game update loop that is detached from the main thread. Benefits of a Message Bus include ease of communication between systems (e.g. an input system communicating with a player movement system), and modularity. For example, code communicating between systems can easily be shaped into a packet and sent over a socket server for multiplayer!
+
+### Kyle's Total Hours: 6.25

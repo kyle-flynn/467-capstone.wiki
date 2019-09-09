@@ -14,5 +14,5 @@
 [Alex's Journal](https://github.com/kyle-flynn/467-capstone/wiki/Alex's-Journal)
 <h2>Deliverables</h2>
 
-[Prospectus](https://github.com/kyle-flynn/467-capstone/wiki/Prospectus)
+[Prospectus](https://github.com/kyle-flynn/467-capstone/wiki/Prospectus)<Br>
 [Feasibility](https://github.com/kyle-flynn/467-capstone/wiki/Feasability)

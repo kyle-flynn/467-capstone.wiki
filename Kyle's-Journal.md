@@ -19,8 +19,11 @@ Researched game design patterns and prototyped versions of a 'Message Bus', a sy
 ### 9/9/19 (1.0 hours)
 Successfully implemented game update loop that is detached from the main thread. Benefits of a Message Bus include ease of communication between systems (e.g. an input system communicating with a player movement system), and modularity. For example, code communicating between systems can easily be shaped into a packet and sent over a socket server for multiplayer!
 
+### 9/9/19 (0.5 hours)
+Had a conference call with a majority of the group. Discussed steps moving forward, started finalizing our plan, and 
+
 ### 9/10/19 (2.0 hours)
 Spent time testing the message bus and experimenting with different update cycles. Created test messages and test systems.
 It seemed to hold up very well, and should prove to be suitable for the project.
 
-### Kyle's Total Hours: 8.25
+### Kyle's Total Hours: 8.75

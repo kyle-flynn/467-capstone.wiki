@@ -23,4 +23,4 @@ Successfully implemented game update loop that is detached from the main thread.
 Spent time testing the message bus and experimenting with different update cycles. Created test messages and test systems.
 It seemed to hold up very well, and should prove to be suitable for the project.
 
-### Kyle's Total Hours: 7.25
+### Kyle's Total Hours: 8.25

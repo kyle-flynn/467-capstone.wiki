@@ -11,7 +11,11 @@ Started my development Journal.
 Meeting in Mak (Upper C-Wing) with whole group.
 Discussed plausibility of game features and possible approaches to the more challenging ones.
 
-### 9/16/19 (0.75 hours)
+### 9/15/19 (0.75 hours)
 Reviewed feasibility report & added content to presentation slide for Repository Organization/Branching.
 
-### Total Hours: 4.75
+### 9/16/19 (1.5 hours)
+Created Testing slide & added content for presentation.
+Filled out peer evals.
+
+### Total Hours: 6.25

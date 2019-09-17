@@ -26,4 +26,10 @@ Had a conference call with a majority of the group. Discussed steps moving forwa
 Spent time testing the message bus and experimenting with different update cycles. Created test messages and test systems.
 It seemed to hold up very well, and should prove to be suitable for the project.
 
-### Kyle's Total Hours: 8.75
+### 9/11/19 (1.0 hours)
+Met with the entire group in person. Discussed our feasibility report and goals with the project.
+
+### 9/17/19 (3.0 hours)
+After re-acquainting myself with C++ and Visual Studio for an absurd amount of time, successfully imported a tileset and drew our first representation of a 'map' or 'world' using a multi-dimensional array of integers. This is a really great first milestone to have in our project!
+
+### Kyle's Total Hours: 12.75

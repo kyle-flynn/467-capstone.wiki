@@ -34,7 +34,7 @@ Sean G., Kyle F., Alex C., Hayden T.
 <p>Even though D&D isn’t usually played solo or in a group of 3 or less we want to have the option for the dungeon master to create side quests instantly without setup on their end. We want to have a system to generate small quests to fill gaps during larger storylines and provide an option for players to advance their progress before continuing further into the world.
 
 <h2>WireFrames</h2>
-<p> Link to powerpoint with wire frame</p>
+<p>https://github.com/kyle-flynn/467-capstone/blob/master/Wire%20Frame.pptx</p>
 
 <h2>Division of Labor</h2>
 <p>Division of labor is still being assessed with the challenges of different level of experience with this style of code. Mainly we will have Kyle and one other programmer doing the code to get the game setup and fundamentally working. While the other 3 of us slowly start helping with side add ons and eventually working towards helping kyle as our mastery of the code increases over time. 

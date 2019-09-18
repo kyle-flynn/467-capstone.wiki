@@ -47,7 +47,8 @@ Sean G., Kyle F., Alex C., Hayden T.
 
 <h2>Deliverables and Milestones</h2>
 
-[Presentation]link here 
+<a href="https://docs.google.com/presentation/d/1aEUAcWQMROOs27GKY87vqqQ0re6nds5byNdU6KJQdBk/edit#slide=id.p">Presentation Link</a>
+
 ### Sprint 1<Br>
 Character creation basics working, no menu
 Minimap generation functionality, no DM customization

@@ -18,4 +18,7 @@ Reviewed feasibility report & added content to presentation slide for Repository
 Created Testing slide & added content for presentation.
 Filled out peer evals.
 
-### Total Hours: 6.25
+### 9/19/19 (1 hour)
+Discord call with Alex & Kyle. Discussed where Kyle was with the app's foundation and which parts to work on individually.
+
+### Total Hours: 7.25

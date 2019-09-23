@@ -8,8 +8,11 @@ Had phone call with group to discuss what we actualy want to do for the project.
 Worked on Prospectus. Had confrence call with Sean to discuss project.  
 ### 9/4/19 (0.5 hours) 
 Discussed with team where we wish to take the project.  
-### 9//19 (1.5 hours) 
-Had call with Alex and Kyle to discuss next steps and what we need to get and done and finalize the setup of the project. Also set up feasibilty report and got working on it.  
+### 9/6/19 (1.5 hours) 
+Had call with Alex and Kyle to discuss next steps and what we need to get and done and finalize the setup of the project. Also set up feasibilty report and got working on it. 
+
+##9/10/19 (
+Did research into system we are using and how its all goign to work together. 
 ### Total Number of Hours: 5.25
 
 

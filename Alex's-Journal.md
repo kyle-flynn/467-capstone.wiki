@@ -11,3 +11,6 @@ Discussed the feasibility report and what would be required for it.
 
 ### 9/14/2019 (1.25 hours)
 Worked on Feasibility report and ZenHub backlog items.
+
+### 9/26/2019 (2.5 hours)
+Started work on Dialogue implementation, setting up system to pull dialogue from database and send to HUD at request.

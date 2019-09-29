@@ -10,15 +10,15 @@ Worked on Prospectus. Had confrence call with Sean to discuss project.
 Discussed with team where we wish to take the project.  
 ### 9/9/19 (1.5 hours) 
 Had call with Alex and Kyle to discuss next steps and what we need to get and done and finalize the setup of the project. Also set up feasibilty report and got working on it. 
-##9/10/19 (1.0) hours
+##9/10/19 (1.0 hours)
 Did research into system we are using and how its all goign to work together. 
-##9/11/19 (1.5) hours
+##9/11/19 (1.5 hours)
 Had a group meeting and hashed out all what we needed to do for the fesability and what the proejct will actually be.
-##9/14/19 (3.0) hours
+##9/14/19 (3.0 hours)
 Worked on Feasbility report and and fesabilty presenation.  
-9/18/19 (1.0) hour
+9/18/19 (1.0 hours)
 Looked over what happened in the meeting I missed and the stuff I was assigned and when to get it done.
-9/22/19(2.0) hour
+9/22/19(2.0 hours)
 Did research for the specfic areas of the project I will be working on.
 ### Total Number of Hours: 13.75
 

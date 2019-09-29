@@ -21,4 +21,10 @@ Filled out peer evals.
 ### 9/19/19 (1 hour)
 Discord call with Alex & Kyle. Discussed where Kyle was with the app's foundation and which parts to work on individually.
 
-### Total Hours: 7.25
+### 9/23/19 (1 hour)
+Worked on getting my local branch set up in Visual Studio. Spent some time figuring out Visual Studio.
+
+### 9/26/19 (1 hour)
+Discord call with Alex. Talked about Visual Studio misconceptions that were impeding us and JSON adaptions to use for our project.
+
+### Total Hours: 9.25

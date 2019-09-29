@@ -1,7 +1,7 @@
 # Team Zeus
-Hayden Townley
-Kyle Flynn
-Alex Cross
+Hayden Townley<br>
+Kyle Flynn<br>
+Alex Cross<br>
 Sean Greene
 
 ## Introduction

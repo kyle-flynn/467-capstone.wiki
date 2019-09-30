@@ -15,5 +15,5 @@
 <h2>Deliverables</h2>
 
 [Prospectus](https://github.com/kyle-flynn/467-capstone/wiki/Prospectus)<Br>
-[Feasibility](https://github.com/kyle-flynn/467-capstone/wiki/Feasability)
+[Feasibility](https://github.com/kyle-flynn/467-capstone/wiki/Feasability)<Br>
 [Sprint 1 Report](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-1-Report)

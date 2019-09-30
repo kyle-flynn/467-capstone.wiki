@@ -8,7 +8,7 @@ Sean Greene
 ## Introduction:
 Team Zeus- intended to deliver an open world RPG style game where aspects of the game are modeled and put in by the Zeus a player and not the game itself. This game will have very similar mechanics of D&D but have the options for add on and enchantments so each game can be tailor-made and no two campaigns are the same thing. 
 
-## Intended Progress: Describe the features/components you planned to complete by the end of this sprint (the sprint backlog summarized at a high level). 
+## Intended Progress: Describe the features/components you planned to complete by the end of this sprint (the sprint backlog summarized at a high level).
 Describe the features/components you planned to complete by the end of this sprint (the sprint backlog summarized at a high level). 
 
 Our group worked on different components of the game, with each team member having a specialization inside the game itself. Our group completed the following deliverables by the end of sprint 1:

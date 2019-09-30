@@ -32,4 +32,13 @@ Met with the entire group in person. Discussed our feasibility report and goals 
 ### 9/17/19 (3.0 hours)
 After re-acquainting myself with C++ and Visual Studio for an absurd amount of time, successfully imported a tileset and drew our first representation of a 'map' or 'world' using a multi-dimensional array of integers. This is a really great first milestone to have in our project!
 
-### Kyle's Total Hours: 12.75
+### 9/24/19 (2.0 hours)
+Spent the day researching how to implement component-based systems for our entity system. Wrote some test code and looked for other people's implementations to compare.
+
+### 9/28/19 (3.0 hours)
+After exam week finally being over, finally implemented most of the entity component system and tested it with our current code base.
+
+### 9/29/19 (5.0 hours)
+Spent the day no-lifeing the project and the component system. Had an error that perplexed me for a while, but after an hour of troubleshooting had to turn the project on to C++ 17. Entity component system is fully implemented as well as the game's screen manager. Game development can now resume with great speed!
+
+### Kyle's Total Hours: 22.75

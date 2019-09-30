@@ -20,6 +20,10 @@ Worked on Feasbility report and and fesabilty presenation.
 Looked over what happened in the meeting I missed and the stuff I was assigned and when to get it done.
 ### 9/22/19(2.0 hours)
 Did research for the specfic areas of the project I will be working on.
-### Total Number of Hours: 13.75
+### 9/24/19(2.0 hours)
+Looked into what my team has accomplished and where my parts connect.
+### 9/29/19(4.0 hours)
+Worked on Sprint 1 Report.
+### Total Number of Hours: 17.75
 
 

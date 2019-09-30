@@ -30,8 +30,8 @@ No changes needed to be made but push back features not finished back to next sp
 
 ## Update of burn down chart: Update your burndown chart according to the progress made and new effort estimates that you can make after the most recent experiences. 
 
+![S1Burndown](https://user-images.githubusercontent.com/31932398/65850317-61264c00-e31c-11e9-83c6-6c686245a1d5.JPG)
 
-![](link here to screenshot)
 
 ## Conclusion: Brief overview of the status of the group and project overall. 
 Current status of the project is a little behind where we wished to be at this time. We are taking proper steps to help get us back on schedule and to take a more focused approach on this project and hours needed to do the components of the project. We also as a group need to work a little better with communicating and making sure we meet up 1 to 2 times outside of class to work on the project and get updates on every aspect of the project. 

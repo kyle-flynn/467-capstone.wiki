@@ -14,3 +14,9 @@ Worked on Feasibility report and ZenHub backlog items.
 
 ### 9/26/2019 (2.5 hours)
 Started work on Dialogue implementation, setting up system to pull dialogue from database and send to HUD at request.
+
+### 10/2/2019 (1.5 hours)
+Continued working on Dialogue implementation, ran into trouble trying to keep it modular to save work in future with Zeus addition.
+
+##10/3/2019 (4 hours)
+Again continued with Dialogue implementation, spent the time continuing to try and keep modularity for ease later on. Ended up discussing options with Kyle and Sean in a discord call. Created plan to move dialogue to icebox if I'm unable to get a working solution since it's function is not necessary for sprint 1/2.

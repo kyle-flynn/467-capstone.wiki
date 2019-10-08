@@ -18,5 +18,8 @@ Started work on Dialogue implementation, setting up system to pull dialogue from
 ### 10/2/2019 (1.5 hours)
 Continued working on Dialogue implementation, ran into trouble trying to keep it modular to save work in future with Zeus addition.
 
-##10/3/2019 (4 hours)
+### 10/3/2019 (4 hours)
 Again continued with Dialogue implementation, spent the time continuing to try and keep modularity for ease later on. Ended up discussing options with Kyle and Sean in a discord call. Created plan to move dialogue to icebox if I'm unable to get a working solution since it's function is not necessary for sprint 1/2.
+
+### 10/7/2019 (1.25 hours)
+Took another attempt at the Dialogue implementation, made much more progress than previous attempts using a different method. Haven't gotten to testing yet but am much closer than before although my plan is to set aside the dialogue for now as it's an unimportant issue and move onto something required for sprint 2.

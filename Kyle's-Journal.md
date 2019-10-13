@@ -41,4 +41,16 @@ After exam week finally being over, finally implemented most of the entity compo
 ### 9/29/19 (5.0 hours)
 Spent the day no-lifeing the project and the component system. Had an error that perplexed me for a while, but after an hour of troubleshooting had to turn the project on to C++ 17. Entity component system is fully implemented as well as the game's screen manager. Game development can now resume with great speed!
 
-### Kyle's Total Hours: 22.75
+### 10/2/19 (4.0 hours)
+Implemented several particle systems. (Including lightning, rain, and snow weather systems). These are global systems that can be declared and used at any time. Lots of math and interesting GL functions were used. Created a MathUtils class for simple calculations such as distance and normalizing 2 vectors.
+
+### 10/7/19 (2.0 hours)
+Implemented a text particle system. These are effects mainly used for the main menu, but can be used for any other scenario. Started actual skeleton for main menu.
+
+### 10/12/19 (1.0 hours)
+Created a main menu option class for the main menu screen. Created a scene abstract class to handle various larger scenes. Added selectable main menu options.
+
+### 10/13/19 (1.0 hours)
+Spent a little time to implement the main menu screen as a scene, and made the main menu options actually do things.
+
+### Kyle's Total Hours: 30.75

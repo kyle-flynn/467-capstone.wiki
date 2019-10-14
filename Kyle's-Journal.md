@@ -53,4 +53,7 @@ Created a main menu option class for the main menu screen. Created a scene abstr
 ### 10/13/19 (1.0 hours)
 Spent a little time to implement the main menu screen as a scene, and made the main menu options actually do things.
 
-### Kyle's Total Hours: 30.75
+### 10/14/19 (2.0 hours)
+Worked on the sprint 2 presentation and finished merging the `feature/graphics` branch into `master`. Finished networking, and honestly it's very cool how we can use our entity component system to even develop messages that can be sent across networks.
+
+### Kyle's Total Hours: 32.75

@@ -24,6 +24,14 @@ Did research for the specfic areas of the project I will be working on.
 Looked into what my team has accomplished and where my parts connect.
 ### 9/29/19(4.0 hours)
 Worked on Sprint 1 Report.
-### Total Number of Hours: 17.75
+### 9/30/19(2.0 hours)
+Had call with group and discussed where we work and up date on goals for next sprint.
+### 10/3/19(1.0 hours)
+Researched propities needed and updated code into my system.
+##10/4/19
+Lost my computer... regained computer 10/12/19
+### 10/13/19(1.0 hours)
+Looked over sprint 2 presentation.
+### Total Number of Hours: 21.75
 
 

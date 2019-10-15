@@ -23,3 +23,9 @@ Again continued with Dialogue implementation, spent the time continuing to try a
 
 ### 10/7/2019 (1.25 hours)
 Took another attempt at the Dialogue implementation, made much more progress than previous attempts using a different method. Haven't gotten to testing yet but am much closer than before although my plan is to set aside the dialogue for now as it's an unimportant issue and move onto something required for sprint 2.
+
+### 10/10/2019 (1.5 hours)
+Continued on Dialogue implementation, started by finishing up the behind the scenes work and started looking into the graphics implementation and requirements and existing functions of the program Kyle has already written. Ended with a starting layout and design but have not added functionality yet as I am stuck at finding a GUI library since SFML does not provide one.
+
+### 10/14/2019 (1.5 hours)
+Worked on the sprint 2 power point presentation leading up to class and afterwards worked on finishing the sprint 2 report for submission.

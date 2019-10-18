@@ -56,4 +56,7 @@ Spent a little time to implement the main menu screen as a scene, and made the m
 ### 10/14/19 (2.0 hours)
 Worked on the sprint 2 presentation and finished merging the `feature/graphics` branch into `master`. Finished networking, and honestly it's very cool how we can use our entity component system to even develop messages that can be sent across networks.
 
-### Kyle's Total Hours: 32.75
+### 10/17/19 (3.0 hours)
+Led a development session at my apartment in which Alex and Sean attended. Worked out some basics for the combat screen. Added fonts, and basic graphics.
+
+### Kyle's Total Hours: 35.75

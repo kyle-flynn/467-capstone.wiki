@@ -33,4 +33,10 @@ Worked on the sprint 2 power point presentation leading up to class and afterwar
 ### 10/17/2019 (4.0 hours)
 Started work on the GUI portion of the dialogue implementation, also working on keeping it flexible with item/character customization in the future. Had a group meeting from 6-8pm with Kyle and Sean to discuss/work on the project. During the meeting Kyle answered my questions regarding his existing work on the ECS and Screen manager.
 
-### Total Hours 20.0
+### 10/23/2019 (1.5 hours)
+Got the dialogue editor screen to appear properly with GUI built in, only has partial functionality due to issues that came up with the design of the screen manager.
+
+### 10/24/2019 (4.5 hours)
+Worked on fixing the issue preventing GUI functionality for dialogue and should also work with customization for characters/items/etc. Spent remainder of time working on starting to finalize the dialogue editor screen while developing a plan for other editors.
+
+### Total Hours 26.0

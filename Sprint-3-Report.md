@@ -17,11 +17,11 @@ This requires some back end work as well, some of which was completed in sprint 
 
 
 ## Progress Reflection: 
-World/Object Generation & Minimap implementation is for the most part, completed. A world size is based on user input and a minimap implementation of the world is generated from that. As of right now the world will have square dimensions, but this minor detail should be worked out shortly into sprint 4. We also have a basic Player Menu implementation set up that just needs to be connected to our system. This should also be wrapped up relatively quickly.
+World/Object Generation & Minimap implementation is for the most part, completed. A world size is based on user input and a minimap implementation of the world is generated from that. As of right now the world will have square dimensions, but this minor detail should be worked out shortly into sprint 4. We also have a basic Player Menu implementation set up that just needs to be connected to our system. This should also be wrapped up relatively quickly. Even though it has taken much longer expected, customization screens are close to being merged into master. Currently they have a back end functionality and majority of the GUI functionality just with some minor issues.
  
 
 ## Problems Encountered:
-Problems encountered are two major out of code problems. We had 1 team member and our main code contributor(Kyle) be out of the nation for the majority of the sprint. Resulting in hard ways to communicate but also in lack of availability. The second out of code problem encountered is mid-semester break which resulted in other team members going home and being not available for a portion of the sprint. 
+Communication has been the biggest problem with several people being away for the fall break and work involved trips. Trying to establish communication has made getting clarification a bit difficult but not impossible and progress updates have been sparse. Other issues have come up while trying to find a GUI library compatible with SFML as some features require a more expansive user interface than what we would be able to accomplish in the time provided and existing libraries, while very robust, are sparsely detailed with many functions/features being undocumented or incorrectly documented as the library updated.
 
 
 ## Projected Progress:
@@ -45,7 +45,7 @@ This means we plan on pushing some of the more advanced issues such as questing,
 
 
 ## Conclusion:
-Current status of the project was around where we expected to be in our Sprint 3 estimations. We have established solid foundations to continue to build off of and still see no need to cut any of our promised features. Though we could definitely still improve our group communication, busy schedules were the main conflict of this Sprint. We have a general consensus that the pressure is now on in order to deliver everything we'd hoped to include. You should expect to see significantly more work from future Sprints 4 & 5 than and of the previous.
+Currently we are behind our Sprint 3 expectations much like we were for Sprints 1 and 2 however we haven't fallen behind our deadline for intended features. With that however, we are expecting less time at the end of the semester to work on extra features we would have liked to implement should time and feasibility allow. This delay is partly in due to the trouble we've had communicating throughout the entire semester with a larger struggle in Sprint 3 due to the break and work conflicts. We still see it reasonable to expect a deliverable, fully functional game by the end of the semester however it's going to require better communication and more frequent progress updates by individual group members so there's a better understanding by everyone where we are and what needs to be accomplished by the group as a whole.
 
 
 

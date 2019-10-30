@@ -40,7 +40,8 @@ This means we plan on pushing some of the more advanced issues such as questing,
 
 
 ## Update of burn down chart: 
-![S1Burndown]()
+![image](https://user-images.githubusercontent.com/31932398/67857445-33841c80-faed-11e9-9afb-31125c3b80cd.png)
+
 
 
 ## Conclusion:

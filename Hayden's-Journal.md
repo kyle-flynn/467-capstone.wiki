@@ -32,6 +32,14 @@ Researched propities needed and updated code into my system.
 Lost my computer... regained computer 10/12/19
 ### 10/13/19(1.0 hours)
 Looked over sprint 2 presentation.
-### Total Number of Hours: 21.75
+### 10/14/19(0.5 hours)
+Discussed with gorup of current state of project.
+### 10/20/19(2.0 hours)
+Wroked on Player Menu.
+### 10/26/19(2.0 hours)
+Worked on Player Menu and Sprint 3 Report.
+### 10/29/19(4.0 hours)
+Finsihed up Plyer Menu.
+### Total Number of Hours: 31.25
 
 

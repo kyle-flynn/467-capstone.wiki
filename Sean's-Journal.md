@@ -27,4 +27,28 @@ Worked on getting my local branch set up in Visual Studio. Spent some time figur
 ### 9/26/19 (1 hour)
 Discord call with Alex. Talked about Visual Studio misconceptions that were impeding us and JSON adaptions to use for our project.
 
-### Total Hours: 9.25
+### 9/29/19 (2 hours)
+Worked on Sprint 1 Report. Organized Zenhub issues and their estimates. 
+
+### 9/30/19 (1.5 hours)
+Discord call with entire group. Discussed Sprint reports, Zenhub estimates, and individual assignments.
+
+### 10/03/19 (8 hours)
+Spent the day familiarizing myself with the relevant portions of code for my individual tasks. Had a brief discord session with Alex. Fixed 4x4 map so that it generated the correct tiles for more than just the first row. Added comments to clear up confusion. Also spent time trying to figure out Visual Studio's issue with pushing to the remote repo.
+
+### 10/17/19 (1.25 hours)
+Group coding session with Kyle and Alex. Managed to fix a Visual Studio file path issue that was preventing the project from building correctly.
+
+### 10/22/19 (0.5 hours)
+Tried solving Alex's compiler error.
+
+### 10/26/19 (4 hours)
+Tried to figure out issue with non-square tile generation. Moved on to minimap generation based on world generation data.
+
+### 10/29/19 (4 hours)
+Made it so the world/minimap were generated based on user input & struggled with Visual Studio's build errors for a while.
+
+### 10/30/19 (2 hours)
+Added finishing touches to Sprint 3 Report, organized some issue statuses/Zenhub to make the burndown chart, and finally got my journal up to date with my work thus far.
+
+### Total Hours: 32.50

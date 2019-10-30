@@ -17,6 +17,7 @@ This requires some back end work as well, some of which was completed in sprint 
 
 
 ## Progress Reflection: 
+World/Object Generation & Minimap implementation is for the most part, completed. A world size is based on user input and a minimap implementation of the world is generated from that. As of right now the world will have square dimensions, but this minor detail should be worked out shortly into sprint 4. We also have a basic Player Menu implementation set up that just needs to be connected to our system. This should also be wrapped up relatively quickly.
  
 
 ## Problems Encountered:
@@ -43,7 +44,7 @@ This means we plan on pushing some of the more advanced issues such as questing,
 
 
 ## Conclusion:
-
+Current status of the project was around where we expected to be in our Sprint 3 estimations. We have established solid foundations to continue to build off of and still see no need to cut any of our promised features. Though we could definitely still improve our group communication, busy schedules were the main conflict of this Sprint. We have a general consensus that the pressure is now on in order to deliver everything we'd hoped to include. You should expect to see significantly more work from future Sprints 4 & 5 than and of the previous.
 
 
 

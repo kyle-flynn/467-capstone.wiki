@@ -39,4 +39,7 @@ Got the dialogue editor screen to appear properly with GUI built in, only has pa
 ### 10/24/2019 (4.5 hours)
 Worked on fixing the issue preventing GUI functionality for dialogue and should also work with customization for characters/items/etc. Spent remainder of time working on starting to finalize the dialogue editor screen while developing a plan for other editors.
 
-### Total Hours 26.0
+### 10/31/2019 (1.0 hours)
+Fixed issues with click-dragging over multiple nodes highlighting them all and grouping them up. Fixed the delete button throwing out-of-bounds errors and exceptions with the string class. Fixed lingering nodes on screen after delete. Left dialogue implementation with only save/load feature and linking of nodes.
+
+### Total Hours 27.0

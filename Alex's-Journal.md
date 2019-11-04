@@ -42,4 +42,7 @@ Worked on fixing the issue preventing GUI functionality for dialogue and should 
 ### 10/31/2019 (1.0 hours)
 Fixed issues with click-dragging over multiple nodes highlighting them all and grouping them up. Fixed the delete button throwing out-of-bounds errors and exceptions with the string class. Fixed lingering nodes on screen after delete. Left dialogue implementation with only save/load feature and linking of nodes.
 
-### Total Hours 27.0
+### 11/3/2019 (1.5 hours)
+Fixed final issues with editing/linking nodes together so only functions missing are save and load. Both save and load require future features to be properly implemented so I created a pull request to merge dialogue into master branch. Started work on item creation/customization next plan to have a base version working within the next couple days using what I've learnt from the dialogue implementation.
+
+### Total Hours 28.5

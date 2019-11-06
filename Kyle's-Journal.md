@@ -59,4 +59,7 @@ Worked on the sprint 2 presentation and finished merging the `feature/graphics` 
 ### 10/17/19 (3.0 hours)
 Led a development session at my apartment in which Alex and Sean attended. Worked out some basics for the combat screen. Added fonts, and basic graphics.
 
-### Kyle's Total Hours: 35.75
+### 10/29/19 (0.5 hours)
+Developed some graphics for the combat mechanics.
+
+### Kyle's Total Hours: 36.25

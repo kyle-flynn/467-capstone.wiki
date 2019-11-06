@@ -45,4 +45,8 @@ Fixed issues with click-dragging over multiple nodes highlighting them all and g
 ### 11/3/2019 (1.5 hours)
 Fixed final issues with editing/linking nodes together so only functions missing are save and load. Both save and load require future features to be properly implemented so I created a pull request to merge dialogue into master branch. Started work on item creation/customization next plan to have a base version working within the next couple days using what I've learnt from the dialogue implementation.
 
+### 11/5/2019 (3.0 hours)
+Had a call with Sean to discuss our progress and work out problem aspects of the project. Went over possibilities for the world generation beyond a fixed sized board to include random generation in both the positive x and negative y axis. Demonstrated the general layout for the editor screens with the current dialogue implementation. Assisted Sean in pushing his current work into the github under a new branch so he's able to share/update everyone on his progress.<br>
+Later worked on the start of the basis for the item and character customization, spent most of the time messing with the entt registry system to try and figure out a way to have one localized registry to store, edit, and share entities across all the classes as well as over the network in the future.
+
 ### Total Hours 28.5

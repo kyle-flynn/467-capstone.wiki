@@ -49,4 +49,7 @@ Fixed final issues with editing/linking nodes together so only functions missing
 Had a call with Sean to discuss our progress and work out problem aspects of the project. Went over possibilities for the world generation beyond a fixed sized board to include random generation in both the positive x and negative y axis. Demonstrated the general layout for the editor screens with the current dialogue implementation. Assisted Sean in pushing his current work into the github under a new branch so he's able to share/update everyone on his progress.<br>
 Later worked on the start of the basis for the item and character customization, spent most of the time messing with the entt registry system to try and figure out a way to have one localized registry to store, edit, and share entities across all the classes as well as over the network in the future.
 
-### Total Hours 28.5
+### 11/6/2918 (5.0 hours)
+Started the item customization, ended the day with a visible editor and ability to add, cycle, view different item stats. Left off with working on editing the items individually without using TGUI to try and make it look a little nicer than the dialogue editor. Design for item customization is able to be copied for character customization with minor adjustments to text/icon position and size. Plan for next days until sprint 4 is to finish item customization, start on character creation, and add movement even if there's no world yet.
+
+### Total Hours 33.5

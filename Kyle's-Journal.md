@@ -62,4 +62,7 @@ Led a development session at my apartment in which Alex and Sean attended. Worke
 ### 10/29/19 (0.5 hours)
 Developed some graphics for the combat mechanics.
 
-### Kyle's Total Hours: 36.25
+### 11/6/19 (2.0 hours)
+Created a GameDataManager class that the team can edit. This ensures us a way of having static assets. Merged Alex's changes into master and fixed several weird merge conflicts.
+
+### Kyle's Total Hours: 38.25

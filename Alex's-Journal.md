@@ -58,4 +58,7 @@ Continued with item customization, fixed a couple issues with item scrolling and
 ### 11/8/2019 (2.5 hours)
 Finished up item customization by fixing the final issues with iterating through existing items, added edit functionality to items and proper updating of the screen during updates to show real time changes on the item list. Left the save/load function until positive on the method we're gonna be using to store objects not in use. With the fixes rewrote large portion of the graphics to be expandable and compatible with any future editors so the character/monster creation screens can reuse some of the item editor code.
 
-### Total Hours 40.0
+### 11/9/2019 (3.5 hours)
+Started and finished the character creation screen, essentially a clone of the item editor adjusted to create and edit character objects instead. Introduced character objects as well to provide an easier way to save to disc.
+
+### Total Hours 43.5

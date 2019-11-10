@@ -40,6 +40,12 @@ Wroked on Player Menu.
 Worked on Player Menu and Sprint 3 Report.
 ### 10/29/19(4.0 hours)
 Finsihed up Plyer Menu.
-### Total Number of Hours: 31.25
+### 11/02/19(4.0 hours)
+Worked through errores revolving around code running and finding soultion. Started working on quest menu screens.
+### 11/09/19(2.0 hours)
+Contined work on quest menu screen.
+### 11/10/19(6.0 hours)
+Finished up quest menu and worked on Sprint 4 presenation. Also had meeting with group to discuss where we are at and how to progress forward.
+### Total Number of Hours: 43.25
 
 

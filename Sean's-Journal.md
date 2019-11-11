@@ -51,4 +51,17 @@ Made it so the world/minimap were generated based on user input & struggled with
 ### 10/30/19 (2 hours)
 Added finishing touches to Sprint 3 Report, organized some issue statuses/Zenhub to make the burndown chart, and finally got my journal up to date with my work thus far.
 
-### Total Hours: 32.50
+### 11/03/19 (3 hours)
+Looked into dynamically creating display text based off of the user's input. Watched a few SFML tutorials on youtube.
+
+### 11/04/19 (5 hours)
+Tried to figure out Visual Studio's problem with my pushes. Had a discord call with Alex and discussed the current state of things individually as well as what should probably be done next so as not to block someone where possible. Alex also managed to help me with a work around Visual Studio in order to push some changes.
+
+### 11/10/19 (10 hours)
+Had a discord call with the whole group. Talked about progress, the presentation, and what could be accomplished before it. Played around with the event loop in order to dynamically set up the appropriate prompts/window displays to streamline the process of entering tile values. Had a 2nd discord call with just Alex to ask/answer some questions and attempt a merge of our branches into master. Problem occurred when overlapping my changes with Alex's. Spent a significant amount of time trying to debug the errors caused by the merge in order to provide an all inclusive demo of our progress thus far for the presentation. Gave up and talked about alternative solutions.
+
+### 11/11/19 (2 hours)
+Worked on a more efficient way to implement the minimap. Set up an image for the presentation using a 2d array of values. Filled out peer evals and made some changes to the sprint 4 powerpoint/wiki.
+
+
+### Total Hours: 52.50

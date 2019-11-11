@@ -65,4 +65,10 @@ Developed some graphics for the combat mechanics.
 ### 11/6/19 (2.0 hours)
 Created a GameDataManager class that the team can edit. This ensures us a way of having static assets. Merged Alex's changes into master and fixed several weird merge conflicts.
 
-### Kyle's Total Hours: 38.25
+### 11/9/19 (1.0 hours)
+Changed the way combat text boxes were rendered. Made them all into vertex arrays instead of raw images. This gives more flexibility in creating text boxes of various widths and heights.
+
+### 11/10/19 (7.0 hours)
+Worked on combat graphics, logic, and mechanics. Got mostly through logic and a little of mechanics. Graphics are all done.
+
+### Kyle's Total Hours: 46.25

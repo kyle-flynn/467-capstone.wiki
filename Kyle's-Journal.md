@@ -69,6 +69,12 @@ Created a GameDataManager class that the team can edit. This ensures us a way of
 Changed the way combat text boxes were rendered. Made them all into vertex arrays instead of raw images. This gives more flexibility in creating text boxes of various widths and heights.
 
 ### 11/10/19 (7.0 hours)
-Worked on combat graphics, logic, and mechanics. Got mostly through logic and a little of mechanics. Graphics are all done.
+Worked on combat graphics, logic, and mechanics. Got mostly through logic and a little of mechanics. Graphics are all done. Had a meeting with the team.
 
-### Kyle's Total Hours: 46.25
+### 11/12/19 (1.0 hours)
+Made small adjustments/tweaks to the combat graphical logic.
+
+### 11/13/19 (5.0 hours)
+Continued work on combat mechanics and overall logic. Lot of work and goods strides were made. Figuring out how to process turns correctly, then the easy part (damaging and actual battle mechanics) can be completed.
+
+### Kyle's Total Hours: 52.25

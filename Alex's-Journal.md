@@ -61,4 +61,10 @@ Finished up item customization by fixing the final issues with iterating through
 ### 11/9/2019 (3.5 hours)
 Started and finished the character creation screen, essentially a clone of the item editor adjusted to create and edit character objects instead. Introduced character objects as well to provide an easier way to save to disc.
 
-### Total Hours 43.5
+### 11/13/2019 (2 hours)
+Created the base for the monster class and gave it an editor screen/features. Left as a slimmed down character asset for things like normal animals, beasts, and mythical creatures where it will be easier to track combat stats since there's no possibility for combat equipment.
+
+### 11/16/2019 (3 hours)
+Added the save/load functionality to existing assets and tied together with their respective editors. Created a small example set for each asset to build/expand upon as needed. Currently working on making sure the save function doesn't duplicate data however looking into the JSON library we're using for a solution to the issue.
+
+### Total Hours 48.5

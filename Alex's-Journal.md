@@ -67,4 +67,7 @@ Created the base for the monster class and gave it an editor screen/features. Le
 ### 11/16/2019 (3 hours)
 Added the save/load functionality to existing assets and tied together with their respective editors. Created a small example set for each asset to build/expand upon as needed. Currently working on making sure the save function doesn't duplicate data however looking into the JSON library we're using for a solution to the issue.
 
-### Total Hours 48.5
+### 11/17/2019 (3 hours)
+Started work on the player UI that will run while in game. Started working on the UI not dependent on incomplete portions of the project (Quest journal, character panel, trade menu). Only got to a display point, no interaction but with most of the base work done. Plan for upcoming week is to have the entirety of the Player UI finished including overworld UI so it will look almost like a fully functioning game.
+
+### Total Hours 51.5

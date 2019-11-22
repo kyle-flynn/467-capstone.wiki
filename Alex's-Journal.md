@@ -70,4 +70,10 @@ Added the save/load functionality to existing assets and tied together with thei
 ### 11/17/2019 (3 hours)
 Started work on the player UI that will run while in game. Started working on the UI not dependent on incomplete portions of the project (Quest journal, character panel, trade menu). Only got to a display point, no interaction but with most of the base work done. Plan for upcoming week is to have the entirety of the Player UI finished including overworld UI so it will look almost like a fully functioning game.
 
-### Total Hours 51.5
+### 11/20/2019 (1 hour)
+Laid out the design for the player UI that can be overlaid onto the world map to let players interact with inventory, quests, playable characters, etc.
+
+### 11/21/2019 (3 hours)
+Started work on the player UI and ended with a drawn menu with no functionality button functionality yet. Later discussed group progress in a discord call and projected progress for everyone up until GVSU project day.
+
+### Total Hours 55.5

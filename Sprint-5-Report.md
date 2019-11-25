@@ -14,6 +14,7 @@ I intended to have all the asset creation done and finished which would include 
 ### Kyle Flynn
 
 ### Sean Greene
+I was hoping to have an efficient method of random world generation ready to go for sprint 6. Right after making my current work functional with the master branch's version of the game loop.
 
 ### Hayden Townly
 My intended progress so far is to have the town menu, quest menu, and player menu function and connected to the game state so far.
@@ -24,6 +25,7 @@ I finished the asset creation, implementing a save load and giving a base for ne
 ### Kyle Flynn
 
 ### Sean Greene
+Unfortunately making my progress compatible with the master branch's code was a much larger obstacle than I'd considered possible. The majority of my work completed this sprint was spent finding an acceptable way to add my progress without compromising the performance of the game. There was a small amount of progress towards randomized generation.
 
 ### Hayden Townly
 The menus have been created with the appropriate stylizatio. I have learned how to edit it the way others have. It has been going well with creating correct stylization for the system and having it have an overall same flow.  
@@ -34,6 +36,7 @@ Biggest problem I encountered this sprint was managing work for other classes. E
 ### Kyle Flynn
 
 ### Sean Greene
+Other classes where quite demanding this sprint, on top of the main issue being that reformatting my previous contributions was no easy task. A significant amount of time was spent struggling to a viable work around to build off of.
 
 ### Hayden Townly
 This still feels like a foregion system to me and trying to understand it 100% still involves kinda 2 steps forward 1 step back with doing the code. Trying to understand it has slowed my progress and made it slower to fulfill my part of the project. Also trying to connect my screen that acts as a middle screen has relied on the completion of other screens to fulfill its objective. 
@@ -44,6 +47,7 @@ Before project day I expect to have the UI added to the world overlay and allow 
 ### Kyle Flynn
 
 ### Sean Greene
+Thanksgiving break should give me the time necessary to get completely caught up to my projected progress from this sprint and if schedules line up well enough, possible get some of the world/entity interactions rolling with Alex.
 
 ### Hayden Townly
 I have gotten the base of the screens connected and will hopefully finalize all connections and making it run smooth. Also if we can complete within the next sprint the town function of the game is completed will have to add town menu to game. 

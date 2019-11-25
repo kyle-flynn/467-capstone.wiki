@@ -12,7 +12,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 ### Alex Cross
 I intended to have all the asset creation done and finished which would include finishing the Monster editor as well as implementing a save/load feature and providing a base for network sharing of assets. I also planned on implementing an entity collision system for overworld/cave movement. Finally I hoped to have finished the player UI present for the majority of the game giving players an interface to work with.
 ### Kyle Flynn
-
+After not being able to finish the combat mechanics last sprint, I needed to finish and clean a lot of that up. The item just ended being a lot to tackle. After that, I intended to start tying a lot of the items together such as screens, and the entity system.
 ### Sean Greene
 I was hoping to have an efficient method of random world generation ready to go for sprint 6. Right after making my current work functional with the master branch's version of the game loop.
 
@@ -23,7 +23,7 @@ My intended progress so far is to have the town menu, quest menu, and player men
 ### Alex Cross
 I finished the asset creation, implementing a save load and giving a base for network sharing as well as started on the player UI and ended with a drawn layout and some functionality but wasn't able to tie it in with the overworld map. I did not start on the movement collision as some issues came up during the sprint.
 ### Kyle Flynn
-
+I was able to finish the battle mechanics and a basic combat AI. I started tying the networking together with combat and character movement, but was not able to finish this. I will have to move it to our final sprint, and accomplish quite a bit.
 ### Sean Greene
 Unfortunately making my progress compatible with the master branch's code was a much larger obstacle than I'd considered possible. The majority of my work completed this sprint was spent finding an acceptable way to add my progress without compromising the performance of the game. There was a small amount of progress towards randomized generation.
 
@@ -34,7 +34,7 @@ The menus have been created with the appropriate stylizatio. I have learned how 
 ### Alex Cross
 Biggest problem I encountered this sprint was managing work for other classes. Ended up with 3 major group projects and 2 individual assignments in this sprint and was unable to spend the same amount of time as I was previously. The other issues that prevented starting movement collision and finishing up the player UI was they rely on other aspects of the project that haven't been finished.
 ### Kyle Flynn
-
+The combat system turned out to be quite complex. In theory, it is relatively simple, but implementing it and having it done in a way that makes the system linear/error-free took a long time. However, now that I was able to take the time to accomplish it properly, networking shouldn’t take very long.
 ### Sean Greene
 Other classes where quite demanding this sprint, on top of the main issue being that reformatting my previous contributions was no easy task. A significant amount of time was spent struggling to a viable work around to build off of.
 

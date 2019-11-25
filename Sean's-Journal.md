@@ -63,5 +63,21 @@ Had a discord call with the whole group. Talked about progress, the presentation
 ### 11/11/19 (2 hours)
 Worked on a more efficient way to implement the minimap. Set up an image for the presentation using a 2d array of values. Filled out peer evals and made some changes to the sprint 4 powerpoint/wiki.
 
+### 11/13/19 (1 hour)
+Looked into solving the compatibility issue between my code and the master branch. Tried to understand some of the other code used in other people's parts.
 
-### Total Hours: 52.50
+### 11/14/19 (2 hours)
+Looked through Alex's TGUI code in the game loop to see if it'd be easier to adapt my interface set up to incorporate his. Failed miserably.
+
+### 11/17/19 (5 hours)
+Took another go at fixing the compatibility issue, realized that the changes I had tried to make using TGUI had also broken my project setup. Discorded with Alex. He assisted me with the new additions to the file storage set up for the game, also asked him questions about his current understanding of the gameloop and what some of his user interface options were capable/incapable of doing. Spent some time after the call attempting to find a viable solution that would work with the current way Alex had the gameloop functioning. Also spent some time reorganizing how I would need to implement the randomized world generation.
+
+### 11/23/19 (1.5 hours)
+Watched a few sfml & c++ pointer tutorials while doing some testing in Visual Studio.
+
+### 11/25/19 (6 hours)
+Got back in the A.M. and managed to get a small piece of my original progress to work the correct way in the gameloop. From there I spent the night re-adapting all my other pieces the same way. Also worked on my sprint 5 report & my journal entries.
+
+
+
+### Total Hours: 68.00

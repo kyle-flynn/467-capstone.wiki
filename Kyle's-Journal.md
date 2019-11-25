@@ -83,4 +83,7 @@ Finished combat mechanics and turn logic. Basic enemy AI was implemented and bat
 ### 11/20/19 (2.0 hours)
 Spent time making network changes and trying to figure out how to tie all of this together for a playable demo.
 
+### 11/22/19 (0.5 hours)
+Had a meeting with the entire team to discuss project and updating sprint report/poster for this sprint.
+
 ### Kyle's Total Hours: 58.25

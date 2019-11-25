@@ -46,6 +46,16 @@ Worked through errores revolving around code running and finding soultion. Start
 Contined work on quest menu screen.
 ### 11/10/19(6.0 hours)
 Finished up quest menu and worked on Sprint 4 presenation. Also had meeting with group to discuss where we are at and how to progress forward.
-### Total Number of Hours: 43.25
+### 11/17/19(4.0 hours)
+Worked on quest menu and features and stylization.
+### 11/19/19(2.0 hours)
+Started poster and sprint report 5
+### 11/18/19(1.0 hours)
+Had meeting with team to discuss current state of project.
+### 11/22/19(1.0 hours)
+Worked on sprint report 5.
+### 11/24/19(5.0 hours)
+Worked on sprint report 5. Finalized poster. Finalized quest.
+### Total Number of Hours: 56.25
 
 

@@ -7,11 +7,10 @@ Sean Greene
 ## Introduction:
 We intend project Zeus to be a live game designer based on aspects of Dungeons & Dragons and Arma 3’s Zeus gamemode. The end goal is to represent a game with the flexibility of the original pen and paper D&D but provide players with an easy to use and expandable platform to continue the game wherever and whenever they want.
 
-In this report, we describe our intended progress, progress, and problems encountered throughout Sprints 1,2,3,4 as well as our projected progress we think is reasonable for Sprint 6 and conclusion of class.
-
+In this report, we describe our intended progress, progress, and problems encountered during sprint 5 and present reasonable progress for the remainder of the project.
 ## Intended Progress:
 ### Alex Cross
-
+I intended to have all the asset creation done and finished which would include finishing the Monster editor as well as implementing a save/load feature and providing a base for network sharing of assets. I also planned on implementing an entity collision system for overworld/cave movement. Finally I hoped to have finished the player UI present for the majority of the game giving players an interface to work with.
 ### Kyle Flynn
 
 ### Sean Greene
@@ -21,7 +20,7 @@ My intended progress so far is to have the town menu, quest menu, and player men
 
 ## Progress Reflection: 
 ### Alex Cross
-
+I finished the asset creation, implementing a save load and giving a base for network sharing as well as started on the player UI and ended with a drawn layout and some functionality but wasn't able to tie it in with the overworld map. I did not start on the movement collision as some issues came up during the sprint.
 ### Kyle Flynn
 
 ### Sean Greene
@@ -31,7 +30,7 @@ The menus have been created with the appropriate stylizatio. I have learned how 
 
 ## Problems Encountered:
 ### Alex Cross
-
+Biggest problem I encountered this sprint was managing work for other classes. Ended up with 3 major group projects and 2 individual assignments in this sprint and was unable to spend the same amount of time as I was previously. The other issues that prevented starting movement collision and finishing up the player UI was they rely on other aspects of the project that haven't been finished.
 ### Kyle Flynn
 
 ### Sean Greene
@@ -41,7 +40,7 @@ This still feels like a foregion system to me and trying to understand it 100% s
 
 ## Projected Progress:
 ### Alex Cross
-
+Before project day I expect to have the UI added to the world overlay and allow interaction up to at least selecting and moving different characters. Also if the world screen is finished I plan on finishing the movement and collision of entities.
 ### Kyle Flynn
 
 ### Sean Greene

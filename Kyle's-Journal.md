@@ -77,4 +77,10 @@ Made small adjustments/tweaks to the combat graphical logic.
 ### 11/13/19 (5.0 hours)
 Continued work on combat mechanics and overall logic. Lot of work and goods strides were made. Figuring out how to process turns correctly, then the easy part (damaging and actual battle mechanics) can be completed.
 
-### Kyle's Total Hours: 52.25
+### 11/14/19 (4.0 hours)
+Finished combat mechanics and turn logic. Basic enemy AI was implemented and battles were relatively fun to play!
+
+### 11/20/19 (2.0 hours)
+Spent time making network changes and trying to figure out how to tie all of this together for a playable demo.
+
+### Kyle's Total Hours: 58.25

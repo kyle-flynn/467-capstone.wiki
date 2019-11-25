@@ -20,5 +20,6 @@
 [Sprint 2 Report](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-2-Report)<Br>
 [Sprint 2 Presentation](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-2-Presentation)<Br>
 [Sprint 3 Report](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-3-Report)<Br>
-[Sprint 4 Presentation](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-4-Presentation)
-[Sprint 5 Report](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-5-Report)
+[Sprint 4 Presentation](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-4-Presentation)<Br>
+[Sprint 5 Report](https://github.com/kyle-flynn/467-capstone/wiki/Sprint-5-Report)<Br>
+[Poster](https://docs.google.com/presentation/d/1dKUPAr8da4kUOYfn5JZw9Jp2wpldQX2R5zvrbl_PusE/edit?usp=sharing)

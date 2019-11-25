@@ -47,7 +47,7 @@ Before project day I expect to have the UI added to the world overlay and allow 
 ### Kyle Flynn
 
 ### Sean Greene
-Thanksgiving break should give me the time necessary to get completely caught up to my projected progress from this sprint and if schedules line up well enough, possible get some of the world/entity interactions rolling with Alex.
+Thanksgiving break should give me the time necessary to get completely caught up to my projected progress from this sprint and if schedules line up well enough, possibly get some of the world/entity interactions rolling with Alex.
 
 ### Hayden Townly
 I have gotten the base of the screens connected and will hopefully finalize all connections and making it run smooth. Also if we can complete within the next sprint the town function of the game is completed will have to add town menu to game. 

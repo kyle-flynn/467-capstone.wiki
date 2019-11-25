@@ -45,9 +45,9 @@ This still feels like a foregion system to me and trying to understand it 100% s
 ### Alex Cross
 Before project day I expect to have the UI added to the world overlay and allow interaction up to at least selecting and moving different characters. Also if the world screen is finished I plan on finishing the movement and collision of entities.
 ### Kyle Flynn
-
+Sprint 6 will involve a lot of collaboration as we tie everyone's contributions together into a fully functional game. I imagine some extra time will be spent helping the others complete their features after we've established a full game integration of most of the primary functions.
 ### Sean Greene
-Thanksgiving break should give me the time necessary to get completely caught up to my projected progress from this sprint and if schedules line up well enough, possibly get some of the world/entity interactions rolling with Alex.
+Thanksgiving break should give me the time necessary to get completely caught up to my projected progress from this sprint and if schedules line up well enough, possibly get some of the world/entity interactions rolling with Alex. We want to complete as much as we can of what was discussed for the completed game.
 
 ### Hayden Townly
 I have gotten the base of the screens connected and will hopefully finalize all connections and making it run smooth. Also if we can complete within the next sprint the town function of the game is completed will have to add town menu to game. 

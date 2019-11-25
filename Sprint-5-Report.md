@@ -1,4 +1,4 @@
-## Sprint 3 Report: 
+## Sprint 5 Report: 
 Hayden Townley<br>
 Kyle Flynn<br>
 Alex Cross<br>
@@ -7,11 +7,11 @@ Sean Greene
 ## Introduction:
 We intend project Zeus to be a live game designer based on aspects of Dungeons & Dragons and Arma 3’s Zeus gamemode. The end goal is to represent a game with the flexibility of the original pen and paper D&D but provide players with an easy to use and expandable platform to continue the game wherever and whenever they want.
 
-In this report, we describe our intended progress, progress, and problems encountered throughout Sprints 1 and 2 as well as our projected progress we think is reasonable for Sprint 4 and beyond.
+In this report, we describe our intended progress, progress, and problems encountered throughout Sprints 1,2,3,4 as well as our projected progress we think is reasonable for Sprint 6 and conclusion of class.
 
 ## Intended Progress:
 
-#Kyle Flynn
+# Kyle Flynn
 At this point we intended game functionality, that includes the core of any game such as movement, a purely basic combat system, world and object generation and for multiplayer games, an established connection that can successfully trade game states across the network.
 
 This requires some back end work as well, some of which was completed in sprint 2 like the entity component system for the character, their stats for combat, and movement principles as well as a way to create objects to spawn around the world.

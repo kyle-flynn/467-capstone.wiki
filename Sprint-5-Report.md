@@ -53,7 +53,7 @@ Thanksgiving break should give me the time necessary to get completely caught up
 I have gotten the base of the screens connected and will hopefully finalize all connections and making it run smooth. Also if we can complete within the next sprint the town function of the game is completed will have to add town menu to game. 
 
 ## Update of burn down chart: 
-![image](https://user-images.githubusercontent.com/31932398/67857445-33841c80-faed-11e9-9afb-31125c3b80cd.png)
+![sprint5burndown](https://user-images.githubusercontent.com/31932398/69544657-2af0fb80-0f5e-11ea-9340-1e5eec0d46ef.JPG)
 
 
 

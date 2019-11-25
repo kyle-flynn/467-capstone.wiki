@@ -14,7 +14,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 
 ### Kyle Flynn
 
-### Sean Green
+### Sean Greene
 
 ### Hayden Townly
 
@@ -23,7 +23,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 
 ### Kyle Flynn
 
-### Sean Green
+### Sean Greene
 
 ### Hayden Townly
 
@@ -33,7 +33,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 
 ### Kyle Flynn
 
-### Sean Green
+### Sean Greene
 
 ### Hayden Townly
 
@@ -43,7 +43,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 
 ### Kyle Flynn
 
-### Sean Green
+### Sean Greene
 
 ### Hayden Townly
 

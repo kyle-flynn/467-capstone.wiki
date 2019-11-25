@@ -11,7 +11,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 
 ## Intended Progress:
 
-# Kyle Flynn
+### Kyle Flynn
 At this point we intended game functionality, that includes the core of any game such as movement, a purely basic combat system, world and object generation and for multiplayer games, an established connection that can successfully trade game states across the network.
 
 This requires some back end work as well, some of which was completed in sprint 2 like the entity component system for the character, their stats for combat, and movement principles as well as a way to create objects to spawn around the world.

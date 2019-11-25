@@ -17,6 +17,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 ### Sean Greene
 
 ### Hayden Townly
+My intended progress so far is to have the town menu, quest menu, and player menu function and connected to the game state so far.
 
 ## Progress Reflection: 
 ### Alex Cross
@@ -26,7 +27,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 ### Sean Greene
 
 ### Hayden Townly
-
+The menus have been created with the appropriate stylizatio. I have learned how to edit it the way others have. It has been going well with creating correct stylization for the system and having it have an overall same flow.  
 
 ## Problems Encountered:
 ### Alex Cross
@@ -36,7 +37,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 ### Sean Greene
 
 ### Hayden Townly
-
+This still feels like a foregion system to me and trying to understand it 100% still involves kinda 2 steps forward 1 step back with doing the code. Trying to understand it has slowed my progress and made it slower to fulfill my part of the project. Also trying to connect my screen that acts as a middle screen has relied on the completion of other screens to fulfill its objective. 
 
 ## Projected Progress:
 ### Alex Cross
@@ -46,7 +47,7 @@ In this report, we describe our intended progress, progress, and problems encoun
 ### Sean Greene
 
 ### Hayden Townly
-
+I have gotten the base of the screens connected and will hopefully finalize all connections and making it run smooth. Also if we can complete within the next sprint the town function of the game is completed will have to add town menu to game. 
 
 ## Update of burn down chart: 
 ![image](https://user-images.githubusercontent.com/31932398/67857445-33841c80-faed-11e9-9afb-31125c3b80cd.png)

@@ -27,11 +27,19 @@ They can adjust this on the fly or pre-game.
 Monster editor is done by Zeus who can use pre-made ones or create their own. They can adjust their speed, mana, hp and attacks. 
 
 <h2>Zeus</h2>
+When playing Dungeon and Dragons you have to spend a lot of time to set up the game, get a hold of the books needed to play, plan out the adventure, and schedule a time and place to play the game. All of these challenges result in not as many people playing Dungeon and Dragons as much nowadays. People desire a solution that involves very little time set up and can be saved and played again very fast and easily over the internet. 
+
+Currently at the moment the only solution that is remotely playable for Dungeon and Dragons online is a site called Roll 20. This solution allows you to play the normal version of Dungeon and Dragons online and works remarkable well. This solution thought doesn't solve the innate problems that come with the game of Dungeon and Dragons like long set up time and needed of material. 
+
+Project Zeus hoped to tackle these issues by being a game that takes most of its characteristics from Dungeon and Dragons and makes it a game that can be played any time any where. With no setup truly needed and ability to restart and replay at a moments notice. The customization options should be endless with each playtime a different and fun experience.
+
+What we finished up making is a base model of the game that demonstrates the concepts and designs we hoped to implement but it fails to be a complete game. In the following paragraphs ill demonstrate the features we added and what they are capable of doing and show they can effect the game. 
+<h3>Map</h3>
+ 
 
 <h2>Areas of Technical Growth</h2>
 
 ### Kyle <br>
-
 
 ### Sean <br>
 

@@ -2,7 +2,6 @@
 Prepared by: Kyle F., Sean G., Alex C., and Hayden T.<br>
 
 <h2>Abstract</h2>
-<br><br> 
 Project Zeus is a special take on your traditional role-playing video game. The user has the option to create their own items, characters, move sets, quests, and over world map. This greatly differs from the more traditional single path that most role-playing games encapsulate. Modeled after the famed game of Dungeons & Dragons, Project Zeus wants to give you a customized adventuring experience.  
 
 The major complements of the game is players to connect with one another via a network and join all in one collective world. In this world the Zeus(GM) will control ever aspect of this game. From the initial world map and design, to custom items, custom NPC, and even custom monsters. All of this is easily adjustable an created by GM during and prior to game play. Most modification and adjustments can be done on the fly and not having to stop the game and restart it. 

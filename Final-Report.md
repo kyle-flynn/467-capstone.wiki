@@ -34,7 +34,18 @@ Currently at the moment the only solution that is remotely playable for Dungeon 
 Project Zeus hoped to tackle these issues by being a game that takes most of its characteristics from Dungeon and Dragons and makes it a game that can be played any time any where. With no setup truly needed and ability to restart and replay at a moments notice. The customization options should be endless with each playtime a different and fun experience.
 
 What we finished up making is a base model of the game that demonstrates the concepts and designs we hoped to implement but it fails to be a complete game. In the following paragraphs ill demonstrate the features we added and what they are capable of doing and show they can effect the game. 
+
+<h3>Player</h3>
+
+<h3>Zeus</h3>
+
 <h3>Map</h3>
+
+<h3>Items</h3>
+
+<h3>Quest</h3>
+
+<h3>Multiplayer</h3>
  
 
 <h2>Areas of Technical Growth</h2>

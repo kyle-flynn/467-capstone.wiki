@@ -8,8 +8,26 @@ The major complements of the game is players to connect with one another via a n
 
 The combat system in the game will be turn-based strategy similar to Pokemon and final fantasy with the players able to chose to attack, use an item, or flee. While the Zeus will control the monsters and what attacks they will do and what these attacks can do. This Combat will be highly interactive with minor graphics and text chat displaying what is going on and effects of such maneuvers. 
 
-<h2>Introduction</h2><br>
-<br>
+<h2>Introduction</h2>
+We intend project Zeus to be a live game designer based on aspects of Dungeons & Dragons and Arma 3’s Zeus gamemode. The end goal is to represent a game with the flexibility of the original pen and paper D&D but provide players with an easy to use and expandable platform to continue the game wherever and whenever they want.
+
+For character creation we intended the user to adjust the players name, HP, and mana and icon.
+
+For quests they can adjust name, goal, and reward.
+
+For items, they can adjust type of item, which then effects its stat dependent on what type it is. 
+Weapon has a damage value.
+Equitable has effect or defense value. 
+Consumable has a 1 time use effect.
+Others can be quest items and have no effects other than name and description. 
+
+Map creation from the Zeus can add in many different tiles from trees, bushes, towns, to dungeons. 
+They can adjust this on the fly or pre-game.
+
+Monster editor is done by Zeus who can use pre-made ones or create their own. They can adjust their speed, mana, hp and attacks. 
+
+<h2>Zeus</h2>
+
 <h2>Areas of Technical Growth</h2>
 
 ### Kyle <br>

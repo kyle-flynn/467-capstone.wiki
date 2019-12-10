@@ -54,8 +54,9 @@ For players they have a couple different options to do for each action on their 
 
 <h3>Multiplayer</h3>
 
+
 <h3>Zeus</h3>
- 
+ Zeus is the controller of the world. He gets to adjust map tiles. Add different features and dungeons. He can create and edit monsters on the fly. He can even adjust players as well. Pretty much the Zeus can edit anything that was created by the game and can also creature anything as well. 
 
 <h2>Areas of Technical Growth</h2>
 

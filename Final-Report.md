@@ -18,10 +18,12 @@ The combat system in the game will be turn-based strategy similar to Pokemon and
 
 ### Sean <br>
 
-### Alex <br>
-  
+### Alex <br> 
 
 ### Hayden <br> 
+At the beginning of the semester I had only and introductory idea into SFML being I used it a little bit in CIS 367. After working with SFML for a whole semester I have gotten a lot better of a hold on the concepts and fundamental ideas of what SFML is made for. I have gotten a much better appreciation for why people use game engines instead of trying to create their own. 
+
+Working in C++ was another fun endeavor for I have had a lot of experience with C++ through my time at GV but nothing can truly prepare for a whole project written in it. I faced new issues that I didn't even know existed and had to spend time researching and talking with other to figure out issues. My understanding and knowledge of C++ grew a lot threw the semester as well. 
 
 <h2>Software Engineering Code of Ethics and Professional Practice</h2>
 

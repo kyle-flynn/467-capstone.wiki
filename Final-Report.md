@@ -23,55 +23,51 @@ Prepared by: Kyle F., Sean G., Alex C., and Hayden T.<br>
 ### Principle 1: PUBLIC
 1.3 Be honest and trustworthy.
 
-We faced many uncertainties during the project. We had honest appraisals of our abilities and accessed how we were going to deliver more then Ingenium required.
+We faced many uncertainties during the project. We had honest appraisals of our abilities and accessed how we were going to deliver what we intended for our project. 
 
 1.5 Respect the work required to produce new ideas, inventions, creative works, and computing artifacts.
 
-Initially reviewing the scope we were certain that there wasn't enough work to keep everyone gainfully employed. After brainstorming among ourselves we sought input from our professor. He provided guidance along our path as we pursued our vision.
+Initially reviewing the scope we were certain that there was enough work and time for all of us to complete the project. After getting involved and digging deeper we realized we had bitten off more then we can chew resulting in us not getting to the final completion as we desired. 
 
 ### Principle 2: CLIENT AND EMPLOYER
 2.1 Strive to achieve high quality in both the processes and products of professional work.
 
-When the Ingenium provided us with the project scope we conducted a weekly cadence meeting to 
-ensure it was that the quality was being met.
+When assigned this project we had bi-weekly meeting to ensure each other was completing the tasks assigned to thm. 
 
 2.2 Maintain high standards of professional competence, conduct, and ethical practice.
 
-This principle we pushed through challenges, received guidance from the professor, and had some technical reviews to communicate and understand the plugin/widget.
+This principle we pushed through challenges, and had some technical reviews to communicate and understand SFML.
 
 2.4 Accept and provide appropriate professional review.
 
-We actively met to ensure that everyone was on the same page from a development perspective. We sorted out testing plans and approaches while providing each other feedback before and after review changes with Ingenium.
+We actively met to ensure that everyone was on the same page from a development perspective. We sorted out testing plans and approaches while providing each other feedback before and after review changes.
 
 ### Principle 3: PRODUCT
 3.3 Manage personnel and resources to enhance the quality of working life.
 
-As various members became unavailable to further the widget, we were able to shift the priorities to refactoring, documentation, and completion of the PDF files. 
+As various members became unavailable and busy others picked up the slack and balanced off the work, when everyone became available again. 
 
 3.5 Create opportunities for members of the organization or group to grow as professionals.
 
-We achieved this by initially through the design of the project. None of us had experience utilizing JavaScript within PDFs. Also, we had to investigate using PHP, ServerPress, and WordPress plugins. The entire development process from PDF to plugin to widget represented growth opportunities for our team. 
+We achieved this by initially through the design of the project. None of us had experience utilizing SFML other than Kyle. With the exprienc e we learned we all got a good basic foothold of SFML and its functionality it can offer. 
 
 ### Principle 4: JUDGEMENT
 4.1 Uphold, promote, and respect the principles of the Code.
 
-When developing the widget we documented the code/work that was attribute to other authors.
+When developing the game we payed for added benefits such as book screen. 
 
 <h2>Teamwork Reflection</h2>
-
-
+We had meetings as they were needed and schedules permitted. A lot of our communication came from the meetings we scheduled and the problems noticed during them. We communicated fairly often via text, discord and slack.With this communication we were able to diagnose problems and look into solutions for issues. In the end we could have still used better communication and better commenting to help with merging each others code with one another. We spent a good portion of the project just focusing on combining one another code.
 
 <h2>Conclusion</h2><br>
-
+We had a successful semester none the less even with the challenges occurred. We had clear goals at the beginning of the semester and once we realized we weren't going to be able to achieve everything we thought we initial could we scaled back the project and delivered a good mock-up of the Zeus game and its capabilities it could offer. This mock-up is a great way to show off what what is initial thought of and is capable of us, with the time we had to do the project we demonstrated what we could do with more time if we had it. Zeus could become a great game with more time put into it.
 <br>
 
 ### Major Challenges Encountered
+We had a couple of major problems encountered during the lifespan of the project. The first big one was the actually development of the game and what we desired it to be and how it would function. We spent an extra 2 weeks just devolving the concepts and finite details of what this project actually be. Our second major problem encountered was diving down into and understanding SFML. Being it not a game engine we spent a lot of time of just understanding the code and then a lot of time initial setting up the project to be functional. Another major problem encountered was availability of individuals. During the semester each team member seemed to have a sprint where they were not available to do work to help with the project(Except Alex), which resulted in make-up work being needed to be done the following sprint. Lastly we faced a problem when connecting each others code with one another. When we initial designed our individual code we didn't take the fact of merging with one another the hardships that detailed that entailed and were bogged down trying to merge one another code. 
 
-
- 
 ### Future Work
-
-
+Currently the Zeus game is not-complete and would benefit from more time spent into it to complete it. Some of the functionality and capabilities are limited or having some minor bugs. Currently at the moment no team member has decided to take the project and make it to anything more but it has been discussed with Kyle and Alex expressing interest in possible extending this project and seeing what they could achieve with it. 
 
 ### Keys to Success<br>
-
+Our team feels that the current curriculum at Grand Valley, provided us with everything we needed to accomplish our capstone objects. We'd like to especially recognize the availability of, and encouragement from the faculty as a major contributing component of our success. Specifically Hans Dulimarta and his course of CIS 367 of introducing us to Computer Graphics and SFML. We could have done better with a little bit more communication and maybe doing weekly calls instead of bi-weekly. In the end we felt are deliverable is appropriate for the time we had to complete. One suggestion could be more focus on communication and the need of it in the professional world. 

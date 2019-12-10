@@ -36,16 +36,21 @@ Project Zeus hoped to tackle these issues by being a game that takes most of its
 What we finished up making is a base model of the game that demonstrates the concepts and designs we hoped to implement but it fails to be a complete game. In the following paragraphs ill demonstrate the features we added and what they are capable of doing and show they can effect the game. 
 
 <h3>Player</h3>
-
-<h3>Zeus</h3>
+When players join they have to create a character. They can easily navigate the screens to reach player create screen. Once there they are are prompted to create a character. They are asked for the players name, a name for the character, health stats, and mana. All of these are saved via basis c++ storage containers and the page is setup in a SFML format. With when it is saved it is shared across the bandwidth and is accessible by other characters to see but with only the person who created it the ability to edit( Zeus can edit other characters). 
 
 <h3>Map</h3>
+The map is automatically generated but has the ability for the Zeus to edit as freely. When it is generated it has a two layer effect. The first layer acts as a base foundation and style of block. These are like grass, mountains, hills, trees, lakes, and out of bounds. These are the base foundations of the map and help decide what the next layer will do to effect it. When the second layer is added onto of the first one it can either enhance it or add a feature to it. The first one changes it up accordingly like chopped won tress instead, snowy mountains, a double hill instead of singular, heavy grass lands, or shore line. To add on top of features would be like adding towns, cave entrances, flowers, a moat. These help enhance the world and make it look more realistic and not just grass for ever tile.
 
 <h3>Items</h3>
 
+
 <h3>Quest</h3>
 
+<h3>Combat</h3>
+
 <h3>Multiplayer</h3>
+
+<h3>Zeus</h3>
  
 
 <h2>Areas of Technical Growth</h2>

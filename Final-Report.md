@@ -45,8 +45,12 @@ The map is automatically generated but has the ability for the Zeus to edit as f
 
 
 <h3>Quest</h3>
+Quests are created by Zeus and added to the campaign to act more like notes at the current moment than have actually game play functionality.  It has 3 category to be filled in when created by Zeus name, end goal, and reward. They are all stored as strings and can be accessed by the Zeus and players to see when in the game. They can be edited to adjust accordingly and add more than 1 quest to have at a time.  
 
 <h3>Combat</h3>
+The combat system in our game is functionality where encounters can occur in the over world but can be demonstrated via a side menu to see it is set up and its functionality. The combat system is done by each person having a random speed modifier added to determine who goes first. After this modifier is added and turn order is decided each person goes in their order. 
+
+For players they have a couple different options to do for each action on their turn. They have attack which allows them to deal damage to a monster. Use an item that will have a 1 time effect to help in combat. Flee try to run away from the counter. Brace a bonus to your defense to tank hits better. Monsters have a range of attacks that can deal damage. The Zeus controls what options the monster does. 
 
 <h3>Multiplayer</h3>
 

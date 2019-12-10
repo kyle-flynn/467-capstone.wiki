@@ -56,6 +56,16 @@ Had meeting with team to discuss current state of project.
 Worked on sprint report 5.
 ### 11/24/19(5.0 hours)
 Worked on sprint report 5. Finalized poster. Finalized quest.
-### Total Number of Hours: 56.25
+### 12/1/19(2.0 hours)
+Finalizing quest screen connection.
+### 12/4/19(.75 hours)
+Worked on presentation slides and abstract.
+### 12/5/19(3.0 hours)
+Project Day
+### 12/10/19(8.0 hours)
+Worked on Final Report and finished it all. Worked on finishing up quest screen.
+### 12/11/19(2.0 hours)
+Presented final release.
+### Total Number of Hours: 72
 
 

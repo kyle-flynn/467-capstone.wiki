@@ -42,7 +42,12 @@ When players join they have to create a character. They can easily navigate the 
 The map is automatically generated but has the ability for the Zeus to edit as freely. When it is generated it has a two layer effect. The first layer acts as a base foundation and style of block. These are like grass, mountains, hills, trees, lakes, and out of bounds. These are the base foundations of the map and help decide what the next layer will do to effect it. When the second layer is added onto of the first one it can either enhance it or add a feature to it. The first one changes it up accordingly like chopped won tress instead, snowy mountains, a double hill instead of singular, heavy grass lands, or shore line. To add on top of features would be like adding towns, cave entrances, flowers, a moat. These help enhance the world and make it look more realistic and not just grass for ever tile.
 
 <h3>Items</h3>
-
+There are four different types of items you can create. 
+Weapons- are items used by players to attack creatures. There are a range of them. The stats they take in are damage and pierce damage. So some items are better against armor while other are more hack and slash. They have basic stats of name and damage values in each field
+Consumable- Are one time use items that can be used once to either enhance your player when searching through the world or help you during a combat. These can heal you, make you perform a specific attack, and do a variety of other things. 
+Equitable- are items that can be worn by players to help enhance their players, by adding more mana, or hp, or buffing their defense. Each player can only have 1 item equipped to them. 
+Other- These items are more quest dependent items or items needed for mission. Such as a delivery. These can also be notes or information that is given to them in form of a note. 
+All four have different attributes but share overly layout of setting them up and creating them. 
 
 <h3>Quest</h3>
 Quests are created by Zeus and added to the campaign to act more like notes at the current moment than have actually game play functionality.  It has 3 category to be filled in when created by Zeus name, end goal, and reward. They are all stored as strings and can be accessed by the Zeus and players to see when in the game. They can be edited to adjust accordingly and add more than 1 quest to have at a time.  
@@ -53,7 +58,7 @@ The combat system in our game is functionality where encounters can occur in the
 For players they have a couple different options to do for each action on their turn. They have attack which allows them to deal damage to a monster. Use an item that will have a 1 time effect to help in combat. Flee try to run away from the counter. Brace a bonus to your defense to tank hits better. Monsters have a range of attacks that can deal damage. The Zeus controls what options the monster does. 
 
 <h3>Multiplayer</h3>
-
+The multiplayer of the game is set up by the host where each other player will join and connect with them. They will need the basic information of a port and ip to connect to the host. Once connected all new information will be sent to the host which then will be sent out to all the remaining players. This being map updates to new items to notes.
 
 <h3>Zeus</h3>
  Zeus is the controller of the world. He gets to adjust map tiles. Add different features and dungeons. He can create and edit monsters on the fly. He can even adjust players as well. Pretty much the Zeus can edit anything that was created by the game and can also creature anything as well. 

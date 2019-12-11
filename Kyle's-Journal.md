@@ -86,4 +86,10 @@ Spent time making network changes and trying to figure out how to tie all of thi
 ### 11/22/19 (0.5 hours)
 Had a meeting with the entire team to discuss project and updating sprint report/poster for this sprint.
 
-### Kyle's Total Hours: 58.25
+### 12/5/19 (3.0 hours)
+Spent the first two hours with the team doing presentations and demos at the PCEC project day. Spent the other hour trying to figure out how to get two instances of the game running at the same time.
+
+### 12/11/19 (3.0 hours)
+Something happened to the master branch and my local feature/combat branch. When I tried to merge master into feature/combat, nothing compiled anymore. I started trying to test some theories about how to complete the networking side of things, however they are not turning out.
+
+### Kyle's Total Hours: 64.25

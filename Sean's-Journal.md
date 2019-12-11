@@ -78,6 +78,26 @@ Watched a few sfml & c++ pointer tutorials while doing some testing in Visual St
 ### 11/25/19 (6 hours)
 Got back in the A.M. and managed to get a small piece of my original progress to work the correct way in the gameloop. From there I spent the night re-adapting all my other pieces the same way. Also worked on my sprint 5 report & my journal entries.
 
+### 12/01/19 (2 hours)
+Did some research on the random generation methods that Alex suggested. Watched a youtube tutorial of someone doing something similar.
+
+### 12/03/19 (0.5 hours)
+Made a quick attempt at mimicking what I'd seen in the tutorial a few days ago.
+
+### 12/04/19 (0.5 hours)
+Took another look at the randomized tutorial.
+
+### 12/05/19 (2 hours)
+Project day shenanigans.
+
+### 12/08/19 (1.5 hours)
+Managed to get something tangible for the randomized tile generation feature. Realized that my set up would lead to another mess with everyone else's use of the game loop.
+
+### 12/10/19 (2 hours)
+Tried one last time to find a solution that wouldn't break the master branch. Gave up and did my part of the Final Report.
+
+### 12/11/19 (2.5 hours)
+Finished up my remaining final deliverables. Made the final video.
 
 
-### Total Hours: 68.00
+### Total Hours: 79.00
